@@ -33,7 +33,9 @@ Create a concise individual (not group) report in a .docx file, using the tool o
 In this report, include:
 1. A cover page containing: the section code (CEP146-NAA or CEP146-NBB), the lab name (Lab 3), your name and Seneca e-mail address, and a list of the names and e-mail addresses of your team members.
 2. Write a narrative of the tasks you performed in this lab. Explain what tools you used, and how you performed each step. If you repeated a step (for example, merging in the other students' branches), you can explain how you performed the first iteration and then just note that you repeated these operations.
-3. Reflect on the experience - what did you find easy, what was confusing or cumbersome, your opinion of the tools you chose to use, and so forth.
-4. Provide a **clear** link to **your specific branch** of your group repository.
-5. On a separate page, a list of all references used, in a standard format (APA or MLA).
-6. Submit the .docx file by the end of this class.
+
+**Names of Group Members:**
+4. Reflect on the experience - what did you find easy, what was confusing or cumbersome, your opinion of the tools you chose to use, and so forth.
+5. Provide a **clear** link to **your specific branch** of your group repository.
+6. On a separate page, a list of all references used, in a standard format (APA or MLA).
+7. Submit the .docx file by the end of this class.
